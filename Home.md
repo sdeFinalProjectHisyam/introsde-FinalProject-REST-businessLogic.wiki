@@ -84,7 +84,9 @@ This request return the list of the goals and their value and uses JSON.
 This request compare the goal value which is set with the user current health profile value and uses JSON.
 
 >> https://sdebusinesslogichisyam.herokuapp.com/introsde/businessLogic/compare/steps
+
 >> https://sdebusinesslogichisyam.herokuapp.com/introsde/businessLogic/compare/sleep
+
 >> https://sdebusinesslogichisyam.herokuapp.com/introsde/businessLogic/compare/water
 
 **Example Response**	
